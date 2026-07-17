@@ -1,39 +1,123 @@
-**Welcome to your Base44 project** 
+# 📦 Inventory Management System
 
-**About**
+A modern desktop-based **Inventory Management System** built with **React, Vite, Electron, Tailwind CSS, and Shadcn UI**. This application helps businesses efficiently manage products, customers, suppliers, sales, purchase orders, billing, reports, and inventory operations through a clean and user-friendly interface.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+---
 
-This project contains everything you need to run your app locally.
+## ✨ Features
 
-**Edit the code in your local development environment**
+- 📦 Product Management
+- 👥 Customer Management
+- 🚚 Supplier Management
+- 🛒 Purchase Order Management
+- 💰 Sales Management
+- 📊 Reports & Analytics
+- 🧾 Billing System
+- 📈 Inventory Tracking
+- 📝 Activity Logs
+- 💻 Desktop Application (Electron)
+- 🎨 Modern Responsive UI
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+---
 
-**Prerequisites:** 
+# 🛠️ Tech Stack
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+- React.js
+- Vite
+- Electron
+- JavaScript
+- Tailwind CSS
+- Shadcn UI
+- Base44 API
+
+---
+
+# 🚀 Getting Started
+
+## Step 1: Install Node.js
+
+Download and install the latest **Node.js LTS** version from:
+
+https://nodejs.org/
+
+---
+
+## Step 2: Clone the Repository
+
+```bash
+git clone https://github.com/muhammadahadcodes/Inventory-Management-System.git
+```
+
+Move into the project folder:
+
+```bash
+cd Inventory-Management-System
+```
+
+---
+
+## Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Step 4: Create Environment File
+
+Create a file named:
+
+```text
+.env
+```
+
+Add the following environment variables:
+
+```env
+VITE_BASE44_APP_ID=69f8e57ec522b628a447bf1d
+VITE_BASE44_API_KEY=81b89b19824743c6b79fff5958f6b64b
+VITE_BASE44_APP_BASE_URL=https://api.base44.com
+```
+
+---
+
+## Step 5: Run the Project
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+# 📁 Project Structure
 
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
+src/
+├── components/
+├── pages/
+├── hooks/
+├── lib/
+├── api/
+├── utils/
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
+electron/
+
+entities/
 ```
 
-Run the app: `npm run dev`
+---
 
-**Publish your changes**
+# 👨‍💻 Author
 
-Open [Base44.com](http://Base44.com) and click on Publish.
+**Muhammad Ahad**
 
-**Docs & Support**
+- GitHub: https://github.com/muhammadahadcodes
 
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
+---
 
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+# 📄 License
+
+This project is intended for educational and portfolio purposes.
