@@ -1,0 +1,66 @@
+{
+  "name": "PurchaseOrder",
+  "type": "object",
+  "properties": {
+    "supplier_id": {
+      "type": "string",
+      "description": "Reference to supplier"
+    },
+    "supplier_name": {
+      "type": "string",
+      "description": "Supplier name snapshot"
+    },
+    "product_id": {
+      "type": "string",
+      "description": "Reference to product"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Product name snapshot"
+    },
+    "quantity_ordered": {
+      "type": "number",
+      "description": "Quantity ordered"
+    },
+    "unit_cost": {
+      "type": "number",
+      "description": "Cost per unit"
+    },
+    "total_cost": {
+      "type": "number",
+      "description": "Total cost"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "received",
+        "cancelled"
+      ],
+      "default": "pending"
+    },
+    "order_date": {
+      "type": "string",
+      "description": "Date of order"
+    },
+    "received_date": {
+      "type": "string",
+      "description": "Date received"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Order notes"
+    }
+  },
+  "required": [
+    "supplier_id",
+    "supplier_name",
+    "product_id",
+    "product_name",
+    "quantity_ordered",
+    "unit_cost",
+    "total_cost",
+    "status",
+    "order_date"
+  ]
+}

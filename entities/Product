@@ -1,0 +1,43 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "category": {
+      "type": "string",
+      "description": "Product category"
+    },
+    "price": {
+      "type": "number",
+      "description": "Selling price"
+    },
+    "cost_price": {
+      "type": "number",
+      "description": "Cost/purchase price",
+      "default": 0
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Current stock quantity",
+      "default": 0
+    },
+    "min_stock": {
+      "type": "number",
+      "description": "Minimum stock threshold for alerts",
+      "default": 5
+    },
+    "barcode": {
+      "type": "string",
+      "description": "Barcode or SKU"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "quantity",
+    "min_stock"
+  ]
+}

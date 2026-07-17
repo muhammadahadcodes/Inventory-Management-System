@@ -1,0 +1,31 @@
+{
+  "name": "ActivityLog",
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "string",
+      "description": "Username who performed the action"
+    },
+    "role": {
+      "type": "string",
+      "description": "User role"
+    },
+    "action": {
+      "type": "string",
+      "description": "Action performed"
+    },
+    "details": {
+      "type": "string",
+      "description": "Details of the action"
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "ISO timestamp"
+    }
+  },
+  "required": [
+    "user",
+    "action",
+    "timestamp"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Sale",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Reference to product"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Product name snapshot"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Quantity sold"
+    },
+    "unit_price": {
+      "type": "number",
+      "description": "Price per unit at time of sale"
+    },
+    "total_price": {
+      "type": "number",
+      "description": "Total price for this line"
+    },
+    "receipt_id": {
+      "type": "string",
+      "description": "Groups items from the same transaction"
+    },
+    "date": {
+      "type": "string",
+      "description": "Date of sale (YYYY-MM-DD)"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "quantity",
+    "unit_price",
+    "total_price",
+    "receipt_id",
+    "date"
+  ]
+}

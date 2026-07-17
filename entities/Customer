@@ -1,0 +1,36 @@
+{
+  "name": "Customer",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Customer full name"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "loyalty_points": {
+      "type": "number",
+      "description": "Loyalty points earned",
+      "default": 0
+    },
+    "total_spent": {
+      "type": "number",
+      "description": "Total amount spent",
+      "default": 0
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes about customer"
+    }
+  },
+  "required": [
+    "name",
+    "phone"
+  ]
+}
